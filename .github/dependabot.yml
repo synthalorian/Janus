@@ -8,6 +8,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     github-actions-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -27,6 +28,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     cargo-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -50,6 +52,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     npm-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -69,6 +72,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     pip-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -88,6 +92,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     bundler-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -107,6 +112,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     gradle-minor-patch-src-mobile-android:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -128,6 +134,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     docker-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -147,6 +154,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     docker-compose-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -166,6 +174,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     pub-minor-patch:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
@@ -184,6 +193,7 @@ updates:
   open-pull-requests-limit: 5
   groups:
     gradle-minor-patch-src-mobile-android-app:
+      applies-to: version-updates
       patterns:
       - "*"
       update-types:
