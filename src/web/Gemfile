@@ -54,5 +54,5 @@ group :development do
 end
 
 gem "tailwindcss-rails", "~> 4.7"
-gem "faraday", "~> 2.14"
+gem "faraday", "~> 2.16"
 gem "redis", "~> 5.4"
